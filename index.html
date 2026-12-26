@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Horn Radar Trainer</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Horn Radar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#111518">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="start" hidden></main>
+<main id="radar" hidden>
+  <canvas id="screen" aria-label="Radar"></canvas>
+  <header id="top"></header>
+  <div id="flags"></div>
+  <div id="notes"></div>
+  <div id="hint" hidden></div>
+  <section id="sheet"></section>
+  <nav id="dock"></nav>
+  <div id="undock" hidden></div>
+  <div id="popup" hidden></div>
+</main>
+<div id="loading"><div class="spin"></div><p id="loading-text">Starting</p></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
